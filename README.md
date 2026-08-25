@@ -90,6 +90,9 @@ vehicle-classifier-tensorflow/
 - OpenCV 4.8 or higher (optional, for webcam)
 - RAM: 8 GB minimum (16 GB recommended)
 - GPU: Recommended for training (optional)
+```bash
+pip install -r requirements.txt
+```
 
 ## Installation
 
@@ -268,10 +271,6 @@ Total parameters: 2,274,625 (16,641 trainable)
 
 ## Troubleshooting
 
-### Error: ModuleNotFoundError: No module named 'tensorflow'
-```bash
-pip install -r requirements.txt
-```
 ### Error: Model not found
 
 First train the model
