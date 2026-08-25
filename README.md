@@ -95,7 +95,7 @@ vehicle-classifier-tensorflow/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/vehicle-classifier-tensorflow.git
+git clone https://github.com/Rahkillah/Vehicle-Classifier-TensorFlow
 cd vehicle-classifier-tensorflow
 ```
 
